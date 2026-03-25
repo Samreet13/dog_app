@@ -1,0 +1,15 @@
+<div class="container">
+  <div class="card shadow p-4 text-center">
+
+    <h2 class="mb-3"><%= @breed.name.capitalize %></h2>
+    
+    <% if @breed.images.any? %>
+      <img src="<%= @breed.images.first.url %>" class="img-fluid rounded mb-3">
+    <% end %>
+
+    <p>This image is fetched dynamically using Dog API.</p>
+
+    <%= link_to "⬅ Back to Breeds", breeds_path, class: "btn btn-dark mt-3" %>
+
+  </div>
+</div>
